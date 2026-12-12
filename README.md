@@ -60,6 +60,19 @@ Running the pipeline exports:
 - `reports/figures/model_metrics_comparison.png`
 - `reports/figures/feature_importance.png`
 
+## Results & Visualizations
+
+| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Logistic Regression** *(Best)* | 0.7020 | 0.9104 | 0.7061 | 0.7953 | **0.7823** |
+| **Random Forest** | 0.7570 | 0.8862 | 0.8073 | 0.8449 | 0.7487 |
+| **Decision Tree** | 0.6760 | 0.8937 | 0.6866 | 0.7766 | 0.6761 |
+
+![ROC Curves](reports/figures/roc_curves.png)
+![Model Metrics Comparison](reports/figures/model_metrics_comparison.png)
+![Confusion Matrices](reports/figures/confusion_matrices.png)
+![Feature Importance](reports/figures/feature_importance.png)
+
 ## Setup & Usage
 
 ### Option A: Run in Google Colab (Recommended)
